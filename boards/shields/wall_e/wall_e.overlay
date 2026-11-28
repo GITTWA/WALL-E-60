@@ -7,8 +7,14 @@
         zmk,physical-layout = &physical_layout0;
     };
 
-    /* Matrice Elettrica Hardware 5x14 (Pin SuperMini nRF52840 / nice_nano_v2)
-     * Nota: P1.02 (in mezzo alla scheda) è riservato per il LED esterno */
+    /* LED fisico Caps Lock (Modulo zmk-behavior-CAPS-LOKS-ACCENTATE)
+     * Collegamento: P1.02 -> Resistenza (1 kΩ - 2.2 kΩ) -> Anodo LED (+) -> Catodo LED (-) -> GND */
+    caps_lock_led: caps_lock_led {
+        compatible = "zmk,caps-acc-led";
+        gpios = <&gpio1 2 GPIO_ACTIVE_HIGH>; /* P1.02 (pad centrale) */
+    };
+
+    /* Matrice Elettrica Hardware 5x14 (Pin SuperMini nRF52840 / nice_nano_v2) */
     kscan0: kscan_0 {
         compatible = "zmk,kscan-gpio-matrix";
         label = "KSCAN";
