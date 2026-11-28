@@ -1,6 +1,6 @@
 # WALL-E 65 — Firmware ZMK (`ITA ISO` per Windows)
 
-Firmware ZMK personalizzato per la tastiera meccanica wireless unibody **WALL-E 65** (68 tasti, layout **Italiano ISO**), basato su microcontrollore **`nice_nano_v2` / SuperMini nRF52840** e **ZMK `v0.3`**.
+Firmware ZMK personalizzato per la tastiera meccanica wireless unibody **WALL-E 67** (68 tasti, layout **Italiano ISO**), basato su microcontrollore **`nice_nano_v2` / SuperMini nRF52840** e **ZMK `v0.3`**.
 
 > ⚠️ **Compatibilità:** Questa configurazione è progettata e ottimizzata **esclusivamente per Windows** con layout di sistema impostato su **Italiano (`ITA ISO`)**.
 
