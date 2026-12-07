@@ -32,19 +32,19 @@
 
         /* 14 Colonne (Fili verdi) */
         col-gpios
-            = <&gpio0 24 GPIO_ACTIVE_HIGH> /* Col 0  (ESC):       P0.24 */
-            , <&gpio1  0 GPIO_ACTIVE_HIGH> /* Col 1  (1):         P1.00 */
-            , <&gpio0 11 GPIO_ACTIVE_HIGH> /* Col 2  (2):         P0.11 */
-            , <&gpio1  4 GPIO_ACTIVE_HIGH> /* Col 3  (3):         P1.04 */
-            , <&gpio1  6 GPIO_ACTIVE_HIGH> /* Col 4  (4):         P1.06 */
-            , <&gpio0 31 GPIO_ACTIVE_HIGH> /* Col 5  (5):         P0.31 */
+            = <&gpio0  9 GPIO_ACTIVE_HIGH> /* Col 0  (ESC):       P0.09 */
+            , <&gpio0 10 GPIO_ACTIVE_HIGH> /* Col 1  (1):         P0.10 */
+            , <&gpio1 11 GPIO_ACTIVE_HIGH> /* Col 2  (2):         P1.11 */
+            , <&gpio1 13 GPIO_ACTIVE_HIGH> /* Col 3  (3):         P1.13 */
+            , <&gpio1 15 GPIO_ACTIVE_HIGH> /* Col 4  (4):         P1.15 */
+            , <&gpio0  2 GPIO_ACTIVE_HIGH> /* Col 5  (5):         P0.02 */
             , <&gpio0 29 GPIO_ACTIVE_HIGH> /* Col 6  (6):         P0.29 */
-            , <&gpio0  2 GPIO_ACTIVE_HIGH> /* Col 7  (7):         P0.02 */
-            , <&gpio1 15 GPIO_ACTIVE_HIGH> /* Col 8  (8):         P1.15 */
-            , <&gpio1 13 GPIO_ACTIVE_HIGH> /* Col 9  (9..,+DX):   P1.13 */
-            , <&gpio1 11 GPIO_ACTIVE_HIGH> /* Col 10 (0):         P1.11 */
-            , <&gpio0 10 GPIO_ACTIVE_HIGH> /* Col 11 ('):         P0.10 */
-            , <&gpio0  9 GPIO_ACTIVE_HIGH> /* Col 12 (ì):         P0.09 */
+            , <&gpio0 31 GPIO_ACTIVE_HIGH> /* Col 7  (7):         P0.31 */
+            , <&gpio0 24 GPIO_ACTIVE_HIGH> /* Col 8  (8):         P0.24 */
+            , <&gpio1  0 GPIO_ACTIVE_HIGH> /* Col 9  (9..,+DX):   P1.00 */
+            , <&gpio0 11 GPIO_ACTIVE_HIGH> /* Col 10 (0):         P0.11 */
+            , <&gpio1  4 GPIO_ACTIVE_HIGH> /* Col 11 ('):         P1.04 */
+            , <&gpio1  6 GPIO_ACTIVE_HIGH> /* Col 12 (ì):         P1.06 */
             , <&gpio1  1 GPIO_ACTIVE_HIGH> /* Col 13 (BACKSPACE): P1.01 (pad centrale) */
             ;
     };
