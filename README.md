@@ -97,19 +97,19 @@ Per evitare pressioni accidentali di reset o cambio profilo Bluetooth, le funzio
 | **Fila 2** (`Caps..ù + Canc`) | `Row 2` | **`P0.17`** | Lato SX — 3° GPIO |
 | **Fila 3** (`Shift SX..SU`) | `Row 3` | **`P0.20`** | Lato SX — 4° GPIO |
 | **Fila 4** (`Ctrl SX..DX`) | `Row 4` | **`P0.22`** | Lato SX — 5° GPIO |
-| **Colonna 0** (`Esc`) | `Col 0` | **`P0.24`** | Lato SX — 6° GPIO |
-| **Colonna 1** (`1`) | `Col 1` | **`P1.00`** | Lato SX — 7° GPIO |
-| **Colonna 2** (`2`) | `Col 2` | **`P0.11`** | Lato SX — 8° GPIO |
-| **Colonna 3** (`3`) | `Col 3` | **`P1.04`** | Lato SX — 9° GPIO |
-| **Colonna 4** (`4`) | `Col 4` | **`P1.06`** | Lato SX — 10° GPIO |
-| **Colonna 5** (`5`) | `Col 5` | **`P0.31`** | Lato DX — 1° GPIO |
+| **Colonna 8** (`8`) | `Col 8` | **`P0.24`** | Lato SX — 6° GPIO |
+| **Colonna 9** (`9..,+DX`) | `Col 9` | **`P1.00`** | Lato SX — 7° GPIO |
+| **Colonna 10** (`0`) | `Col 10` | **`P0.11`** | Lato SX — 8° GPIO |
+| **Colonna 11** (`'`) | `Col 11` | **`P1.04`** | Lato SX — 9° GPIO |
+| **Colonna 12** (`ì`) | `Col 12` | **`P1.06`** | Lato SX — 10° GPIO |
+| **Colonna 7** (`7`) | `Col 7` | **`P0.31`** | Lato DX — 1° GPIO |
 | **Colonna 6** (`6`) | `Col 6` | **`P0.29`** | Lato DX — 2° GPIO |
-| **Colonna 7** (`7`) | `Col 7` | **`P0.02`** | Lato DX — 3° GPIO |
-| **Colonna 8** (`8`) | `Col 8` | **`P1.15`** | Lato DX — 4° GPIO |
-| **Colonna 9** (`9 .. , + DX`) | `Col 9` | **`P1.13`** | Lato DX — 5° GPIO |
-| **Colonna 10** (`0`) | `Col 10` | **`P1.11`** | Lato DX — 6° GPIO |
-| **Colonna 11** (`'`) | `Col 11` | **`P0.10`** | Lato DX — 7° GPIO |
-| **Colonna 12** (`ì`) | `Col 12` | **`P0.09`** | Lato DX — 8° GPIO |
+| **Colonna 5** (`5`) | `Col 5` | **`P0.02`** | Lato DX — 3° GPIO |
+| **Colonna 4** (`4`) | `Col 4` | **`P1.15`** | Lato DX — 4° GPIO |
+| **Colonna 3** (`3`) | `Col 3` | **`P1.13`** | Lato DX — 5° GPIO |
+| **Colonna 2** (`2`) | `Col 2` | **`P1.11`** | Lato DX — 6° GPIO |
+| **Colonna 1** (`1`) | `Col 1` | **`P0.10`** | Lato DX — 7° GPIO |
+| **Colonna 0** (`Esc`) | `Col 0` | **`P0.09`** | Lato DX — 8° GPIO |
 | **Colonna 13** (`Backspace..GIÙ`) | `Col 13` | **`P1.01`** | Pad centrale — 1° extra |
 | **LED Caps Lock** | `caps_lock_led` | **`P1.02`** | Pad centrale — 2° extra |
 
