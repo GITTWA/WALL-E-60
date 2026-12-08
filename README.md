@@ -3,6 +3,8 @@
 Firmware ZMK personalizzato per la tastiera meccanica wireless unibody cablata a mano **WALL-E 60** (66 tasti, layout **Italiano ISO**), basato su microcontrollore **`nice_nano_v2` / SuperMini nRF52840** e **ZMK `v0.3`**.
 
 > ⚠️ **Compatibilità:** Questa configurazione è progettata e ottimizzata **esclusivamente per Windows** con layout di sistema impostato su **Italiano (`ITA ISO`)**.
+>
+> 📌 **Cerchi solo l'elenco rapido delle combinazioni tasti?** Consulta **[`SCORCIATOIE.md`](./SCORCIATOIE.md)**.
 
 ---
 
@@ -18,7 +20,7 @@ Questa tastiera utilizza il modulo personalizzato **[`zmk-behavior-CAPS-LOKS-ACC
 
 ## Funzioni Extra e Differenze rispetto a una normale tastiera Windows
 
-Essendo una tastiera compatta **60% con frecce e `Canc` dedicati (66 tasti)**, integra diverse funzioni personalizzate:
+Essendo una tastiera compatta **60% con frecce e `Canc` dedicati (66 tasti)**, integra diverse funzioni personalizzate *(riassunte anche in [`SCORCIATOIE.md`](./SCORCIATOIE.md))*:
 
 ### 1. Vocali accentate maiuscole automatiche con Caps Lock *(via modulo)*
 Su una normale tastiera Windows italiana, premere `è`, `à`, `ò`, `ù`, `ì` con il Caps Lock acceso produce comunque lettere minuscole. Sulla **WALL-E 60**, leggendo lo stato reale del Caps Lock dal PC:
@@ -132,4 +134,5 @@ Per evitare pressioni accidentali di reset o cambio profilo Bluetooth, le funzio
 ├── zephyr/
 │   └── module.yml                          # Espone la cartella boards/shields al build system
 ├── build.yaml                              # Target di compilazione (nice_nano_v2 + wall_e + studio)
-└── README.md
+├── README.md                               # Documentazione completa del progetto
+└── SCORCIATOIE.md                          # Elenco rapido delle scorciatoie personalizzate
