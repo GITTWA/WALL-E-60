@@ -1,0 +1,86 @@
+# WALL-E 60 — Guida Rapida alle Scorciatoie Personalizzate
+
+Elenco completo delle scorciatoie e funzioni personalizzate del firmware **WALL-E 60** (`ITA ISO` per Windows).
+*(Le normali scorciatoie standard di Windows non sono elencate.)*
+
+---
+
+## 1. Layer `FN` (tenendo premuto `FN` in basso a sinistra)
+
+### Tasti Funzione (`F1` – `F12`)
+| Combinazione | Risultato |
+| :--- | :--- |
+| **`FN` + `1` … `0`** | **`F1`** … **`F10`** |
+| **`FN` + `'`** *(tasto dopo lo `0`)* | **`F11`** |
+| **`FN` + `ì`** *(2 tocchi rapidi entro 250 ms)* | **`F12`** |
+
+### Tasti di sistema e controlli multimediali
+| Combinazione | Risultato |
+| :--- | :--- |
+| **`FN` + `S`** | **`Stamp`** (`Print Screen`) |
+| **`FN` + `P`** | **`Pausa`** (`Pause / Break`) |
+| **`FN` + `I`** | **`Ins`** (`Insert`) |
+| **`FN` + `M`** | **`Muto`** (attiva/disattiva audio) |
+| **`FN` + `N`** | **`Volume -`** |
+| **`FN` + `,`** | **`Volume +`** |
+
+### Navigazione rapida (sulle frecce)
+| Combinazione | Risultato |
+| :--- | :--- |
+| **`FN` + `↑`** | **`Pag↑`** (`Page Up`) |
+| **`FN` + `↓`** | **`Pag↓`** (`Page Down`) |
+| **`FN` + `←`** | **`Home`** (inizio riga) |
+| **`FN` + `→`** | **`Fine`** (`End`, fine riga) |
+
+### Vocali accentate maiuscole rapide *(anche con `Caps Lock` spento)*
+| Combinazione | Risultato |
+| :--- | :--- |
+| **`FN` + `è`** | **`È`** |
+| **`FN` + `à`** | **`À`** |
+| **`FN` + `ò`** | **`Ò`** |
+| **`FN` + `ù`** | **`Ù`** |
+| **`FN` + `ì`** *(1 tocco singolo)* | **`Ì`** |
+
+---
+
+## 2. Vocali accentate maiuscole automatiche con `Caps Lock`
+
+Con **`Caps Lock` attivo** su Windows (indicato dal LED dedicato):
+
+| Tasto premuto | Risultato (`Caps Lock` ON) |
+| :--- | :---: |
+| **`è`** | **`È`** |
+| **`Shift` + `è`** | **`É`** |
+| **`à`** | **`À`** |
+| **`ò`** | **`Ò`** |
+| **`ù`** | **`Ù`** |
+| **`ì`** | **`Ì`** |
+
+---
+
+## 3. Barra rovesciata `\` e Pipe `|` (sul tasto `< >`)
+
+| Combinazione | Risultato |
+| :--- | :---: |
+| **`AltGr` + `<`** | **`\`** *(barra rovesciata)* |
+| **`AltGr` + `Shift` + `<`** | **`|`** *(pipe)* |
+
+---
+
+## 4. "Cassaforte" di Sistema, Bluetooth e Bootloader (Livello 2)
+
+Per evitare attivazioni accidentali, questa modalità è protetta da una **combo a 4 tasti sul lato sinistro** (*Sticky Layer*):
+
+1. Premi contemporaneamente **`Shift SX` + `Ctrl SX` + `FN` + `Alt SX`** *(entro 150 ms)* e **rilasciali**.
+2. Premi il comando desiderato *(dopo un comando il livello si richiude da solo)*:
+
+| Tasto successivo | Azione |
+| :--- | :--- |
+| **`1`** | Seleziona profilo Bluetooth **`0`** |
+| **`2`** | Seleziona profilo Bluetooth **`1`** |
+| **`3`** | Seleziona profilo Bluetooth **`2`** |
+| **`4`** | Seleziona profilo Bluetooth **`3`** |
+| **`5`** | Seleziona profilo Bluetooth **`4`** |
+| **`Tab`** | Commuta uscita tra **Cavo USB ⇄ Bluetooth** |
+| **`P`** | Riavvia in **modalità Bootloader** *(per caricare un nuovo `.uf2`)* |
+| **`Canc`** *(estrema destra Fila 3)* | Cancella il pairing del profilo Bluetooth attivo (`BT_CLR`) |
